@@ -1,13 +1,54 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <title>Safety Management</title>
 </head>
+
 <body>
-<h1>Hello world again</h1>
+
+<section th:fragment="pageContent">
+
+    <h2>Dashboard</h2>
+
+    <p>Welcome to Safety Management System.</p>
+
+    <div class="row g-3 mt-3">
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h5>Reports</h5>
+                <h3>0</h3>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h5>Investigations</h5>
+                <h3>0</h3>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h5>Open Hazards</h5>
+                <h3>0</h3>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h5>Open Tasks</h5>
+                <h3>0</h3>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<th:block th:replace="~{layout/main :: layout(~{::pageContent})}"></th:block>
+
 </body>
 </html>

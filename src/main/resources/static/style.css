@@ -141,3 +141,33 @@ body {
         padding: 12px;
     }
 }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th {
+    position: relative;
+    overflow: hidden;
+}
+
+th .resizer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 6px;
+    height: 100%;
+    cursor: col-resize;
+    user-select: none;
+}
+
+th .resizer:hover {
+    background: #336570;
+}
+
+td {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

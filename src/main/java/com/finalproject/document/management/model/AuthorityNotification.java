@@ -1,2 +1,4 @@
-package com.finalproject.document.management.model;public class AuthorityNotification {
+package com.finalproject.document.management.model;
+
+public class AuthorityNotification {
 }
